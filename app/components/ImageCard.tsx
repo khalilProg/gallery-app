@@ -121,6 +121,7 @@ export default function ImageCard({
       {editing && <PhotoDetailsEditor image={image} onSaved={onSaved} onClose={() => setEditing(false)} />}
       {viewing && (
         <PhotoViewer
+          id={image._id}
           url={image.url}
           title={image.filename ?? "Original photo"}
           onClose={() => setViewing(false)}

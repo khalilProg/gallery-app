@@ -3,7 +3,7 @@ import type { ObjectId } from "mongodb";
 import { getDb } from "./mongodb.ts";
 
 export const CLIP_MODEL = "Xenova/clip-vit-base-patch32";
-const CLIP_VECTOR_SIZE = 512;
+export const CLIP_VECTOR_SIZE = 512;
 export const MAX_INDEX_ATTEMPTS = 4;
 export const LEASE_MS = 120_000;
 
