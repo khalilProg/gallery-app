@@ -102,6 +102,8 @@ docker compose logs -f indexer
 
 Broad searches such as `food`, `clothes`, and `nature` include related tags and can also match visually similar photos. Use **Edit details** on a photo card to add a searchable description, manage manual tags, or remove incorrect AI tags. Descriptions, manual tags, and AI tag removals survive retagging. Retagging reuses compatible CLIP embeddings. To refresh older photos, run `docker compose exec indexer npm run indexing:backfill -- --retag`.
 
+Open a photo and select **Find similar** to compare it against the gallery’s stored CLIP embeddings. The viewer shows up to 12 visually related photos, closest first. Select a thumbnail to open that photo.
+
 For host development, run `npm run indexing:worker` in a second terminal with the same `.env.local` as the app. Use `npm run indexing:backfill` to queue older photos. The first host run can download the CLIP model. The production image downloads the model during its build.
 
 ## Build and verify
